@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="68" viewBox="0 0 1000 68" role="img" aria-labelledby="title desc">
   <title id="title">Engineering philosophy</title>
-  <desc id="desc">I’m less interested in building another demo and more interested in understanding what it takes to make intelligent systems reliable.</desc>
+  <desc id="desc">I build AI projects and test where they fail.</desc>
   <defs>
     <linearGradient id="moving" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#60a5fa"/>
@@ -12,7 +12,6 @@
     </linearGradient>
   </defs>
   <g font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="600" text-anchor="middle">
-    <text x="500" y="27" fill="url(#moving)">“I’m less interested in building another demo and more interested in</text>
-    <text x="500" y="57" fill="url(#moving)">understanding what it takes to make intelligent systems reliable.”</text>
+    <text x="500" y="42" fill="url(#moving)">“I build AI projects and test where they fail.”</text>
   </g>
 </svg>
