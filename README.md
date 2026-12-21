@@ -3,7 +3,7 @@
 # Ankit Arayan Tripathy
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/x2ankit/x2ankit/main/assets/quote-text-only.svg" alt="I’m less interested in building another demo and more interested in understanding what it takes to make intelligent systems reliable."/>
+  <img src="https://raw.githubusercontent.com/x2ankit/x2ankit/main/assets/quote-text-only.svg" alt="I build AI projects and test where they fail."/>
 </p>
 
 
@@ -23,13 +23,20 @@
 
 ---
 
-I work at the intersection of **AI engineering and research**, exploring how ideas move from model experiments into systems that are useful, measurable and dependable.
+I build LLM, computer vision and machine learning projects.
 
 My interests include **Applied AI, deep learning, LLM systems and inference engineering**. I enjoy investigating model behaviour, studying the trade-offs behind performance and reliability, and using experiments to understand what actually works.
 
 I learn by building, reading papers and source code, and sharing what I discover. I’m drawn to open source, research driven problem solving, and ambitious questions that lead to better ways of building AI.
 
 ---
+
+## Projects
+
+- [Remediate](https://github.com/x2ankit/remediate): policy-bounded LLM agent for failed payments, tested on synthetic events.
+- [eDRis](https://github.com/x2ankit/edris): diabetic retinopathy screening prototype using MATLAB and ResNet-50.
+- [Cypher](https://github.com/x2ankit/cypher): integrity checks for computer vision datasets, models and inference records.
+- [Aeroguard](https://github.com/x2ankit/aeroguard): unsupervised anomaly analysis of NASA flight telemetry.
 
 # Tech Stack
 
@@ -52,7 +59,6 @@ I learn by building, reading papers and source code, and sharing what I discover
   <tr>
     <td width="33.33%" align="center" valign="middle">
       <strong>LLM &amp; Generative AI</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Gen%20AI-6C5CE7?style=for-the-badge" height="26" alt="Generative AI"/>
       <img src="https://img.shields.io/badge/Transformers-2F80ED?style=for-the-badge" height="26" alt="Transformers"/>
       <img src="https://img.shields.io/badge/RAG-526B50?style=for-the-badge" height="26" alt="RAG"/>
     </td>
