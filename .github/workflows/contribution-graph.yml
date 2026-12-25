@@ -11,12 +11,19 @@ on:
 permissions:
   contents: write
 
+# Prevent concurrent runs from racing while updating the generated asset.
+concurrency:
+  group: contribution-graph-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Generate 30-day contribution graph
         env:
@@ -32,5 +39,6 @@ jobs:
             echo "Contribution graph is already up to date."
           else
             git commit -m "chore: update contribution graph"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
