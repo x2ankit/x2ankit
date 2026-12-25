@@ -11,6 +11,9 @@
   <a href="https://linkedin.com/in/ankit-tripathy">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  <a href="https://ankittripathy.is-a.dev">
+    <img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
   <a href="https://leetcode.com/ankittripathy">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
