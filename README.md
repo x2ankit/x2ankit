@@ -3,7 +3,7 @@
 # Ankit Arayan Tripathy
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/x2ankit/x2ankit/main/assets/quote-text-only.svg" alt="I build AI projects and test where they fail."/>
+  <img src="https://raw.githubusercontent.com/x2ankit/x2ankit/main/assets/quote-text-only.svg" alt="Intelligence becomes useful when it can act, adapt, and be measured."/>
 </p>
 
 
