@@ -23,11 +23,11 @@
 
 ---
 
-I build LLM, computer vision and machine learning projects.
+I build AI systems and push them beyond the happy path to understand how they behave under real conditions.
 
-My interests include **Applied AI, deep learning, LLM systems and inference engineering**. I enjoy investigating model behaviour, studying the trade-offs behind performance and reliability, and using experiments to understand what actually works.
+My focus is on **agentic AI, MCP servers, tool calling, multi-agent orchestration, LLM workflows, RAG, evaluation and inference engineering**. I’m interested in the engineering behind reliable AI systems: how models use tools, how agents coordinate, and what happens when components fail.
 
-I learn by building, reading papers and source code, and sharing what I discover. I’m drawn to open source, research driven problem solving, and ambitious questions that lead to better ways of building AI.
+I learn by building, experimenting, reading source code and contributing to open source. I’m especially interested in understanding how real systems are designed, tested and improved.
 
 ---
 
@@ -81,11 +81,7 @@ I learn by building, reading papers and source code, and sharing what I discover
 
 ## Open Source
 
-I enjoy exploring unfamiliar codebases, understanding how different teams build and maintain software, and contributing where I can make a useful impact. I’m particularly interested in collaborating with developers, learning established engineering practices and improving through thoughtful code reviews.
-
-- **FOSSASIA**  Community member and CodeHeat team member.
-- **VoxBento**  Exploring its codebase and contribution opportunities.
-- **Other open source communities**  Interested in learning from maintainers, collaborating across teams and contributing to projects beyond my usual areas of work.
+I’m interested in open source as a way to learn from real codebases, collaborate with developers, and contribute practical improvements while growing as an engineer.
 
 ---
 
