@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="82" viewBox="0 0 1000 82" role="img" aria-labelledby="title desc">
   <title id="title">Systems thinking</title>
-  <desc id="desc">The whole is something besides the parts. — Aristotle, Metaphysics VIII.6, 1045a8–10.</desc>
+  <desc id="desc">I build AI projects and test where they fail.</desc>
   <defs>
     <linearGradient id="moving" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#60a5fa"/>
@@ -12,7 +12,7 @@
     </linearGradient>
   </defs>
   <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
-    <text x="500" y="34" font-size="23" font-weight="600" fill="url(#moving)">“The whole is something besides the parts.”</text>
-    <text x="500" y="61" font-size="13" fill="#8b949e">— Aristotle · Metaphysics VIII.6</text>
+    <text x="500" y="34" font-size="23" font-weight="600" fill="url(#moving)">“I build AI projects and test where they fail.”</text>
+    <text x="500" y="61" font-size="13" fill="#8b949e">— AI Engineering</text>
   </g>
 </svg>
