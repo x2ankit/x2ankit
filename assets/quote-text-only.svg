@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="68" viewBox="0 0 1000 68" role="img" aria-labelledby="title desc">
-  <title id="title">Engineering philosophy</title>
-  <desc id="desc">Build it. Break the happy path. Understand why.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="82" viewBox="0 0 1000 82" role="img" aria-labelledby="title desc">
+  <title id="title">Systems thinking</title>
+  <desc id="desc">The whole is something besides the parts. — Aristotle, Metaphysics VIII.6, 1045a8–10.</desc>
   <defs>
     <linearGradient id="moving" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#60a5fa"/>
@@ -11,7 +11,8 @@
       <animate attributeName="x2" values="0%;200%;0%" dur="7s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
-  <g font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="600" text-anchor="middle">
-    <text x="500" y="42" fill="url(#moving)">“Build it. Break the happy path. Understand why.”</text>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <text x="500" y="34" font-size="23" font-weight="600" fill="url(#moving)">“The whole is something besides the parts.”</text>
+    <text x="500" y="61" font-size="13" fill="#8b949e">— Aristotle · Metaphysics VIII.6</text>
   </g>
 </svg>
