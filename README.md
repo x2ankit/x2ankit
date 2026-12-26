@@ -77,12 +77,6 @@ My research interests include **multimodal learning, anomaly detection, and cros
 
 ---
 
-## Open Source
-
-I’m interested in open source as a way to learn from real codebases, collaborate with developers, and contribute practical improvements while growing as an engineer.
-
----
-
 ## GitHub Activity
 
 <div align="center">
