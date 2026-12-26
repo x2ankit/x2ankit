@@ -38,40 +38,30 @@ I work in AI engineering—building reliable agent workflows, Python backends, a
 - [Cypher](https://github.com/x2ankit/cypher): integrity checks for computer vision datasets, models and inference records.
 - [Aeroguard](https://github.com/x2ankit/aeroguard): unsupervised anomaly analysis of NASA flight telemetry.
 
-# Tech Stack
+---
+
+## Tech Stack
 
 <div align="center">
 
-<table width="100%" border="0" cellspacing="0" cellpadding="12">
+<table>
   <tr>
-    <td width="50%" align="center" valign="middle">
-      <strong>Languages</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=python,java,c,cpp&amp;perline=4" height="46" alt="Python, Java, C and C++"/>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <strong>Machine Learning &amp; Deep Learning</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=sklearn,pytorch&amp;perline=2" height="46" alt="Scikit learn and PyTorch"/>
-    </td>
+    <td align="center"><a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="34" alt="Python"/></a><br/>Python</td>
+    <td align="center"><a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="34" alt="C++"/></a><br/>C++</td>
+    <td align="center"><a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch" height="34" alt="PyTorch"/></a><br/>PyTorch</td>
+    <td align="center"><a href="https://huggingface.co/docs/transformers/"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="34" alt="Hugging Face Transformers"/></a><br/>Transformers</td>
+    <td align="center"><a href="https://www.langchain.com/langgraph"><img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="34" alt="LangGraph"/></a><br/>LangGraph</td>
+    <td align="center"><a href="https://qdrant.tech/rag/"><strong>RAG</strong></a></td>
+    <td align="center"><a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" height="34" alt="FastAPI"/></a><br/>FastAPI</td>
   </tr>
-</table>
-
-<table width="100%" border="0" cellspacing="0" cellpadding="12">
   <tr>
-    <td width="33.33%" align="center" valign="middle">
-      <strong>LLM &amp; Generative AI</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Transformers-2F80ED?style=for-the-badge" height="26" alt="Transformers"/>
-      <img src="https://img.shields.io/badge/RAG-526B50?style=for-the-badge" height="26" alt="RAG"/>
-    </td>
-    <td width="33.33%" align="center" valign="middle">
-      <strong>Backend &amp; Data</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=fastapi,mysql,postgres,redis&amp;perline=4" height="46" alt="FastAPI, MySQL, PostgreSQL and Redis"/><br/><br/>
-      <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&amp;logo=pydantic&amp;logoColor=white" height="26" alt="Pydantic"/>
-      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&amp;logo=qdrant&amp;logoColor=white" height="26" alt="Qdrant"/>
-    </td>
-    <td width="33.33%" align="center" valign="middle">
-      <strong>Systems &amp; Tooling</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=docker,linux,git&amp;perline=3" height="46" alt="Docker, Linux and Git"/>
-    </td>
+    <td align="center"><a href="https://docs.pydantic.dev/"><img src="https://cdn.simpleicons.org/pydantic/E92063" height="34" alt="Pydantic"/></a><br/>Pydantic</td>
+    <td align="center"><a href="https://qdrant.tech/"><img src="https://cdn.simpleicons.org/qdrant/DC244C" height="34" alt="Qdrant"/></a><br/>Qdrant</td>
+    <td align="center"><a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="34" alt="PostgreSQL"/></a><br/>PostgreSQL</td>
+    <td align="center"><a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="34" alt="MySQL"/></a><br/>MySQL</td>
+    <td align="center"><a href="https://redis.io/"><img src="https://skillicons.dev/icons?i=redis" height="34" alt="Redis"/></a><br/>Redis</td>
+    <td align="center"><a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="34" alt="Docker"/></a><br/>Docker</td>
+    <td align="center"><a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" height="34" alt="Linux"/></a><br/>Linux</td>
   </tr>
 </table>
 
