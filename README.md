@@ -44,7 +44,6 @@ My research interests include **multimodal learning, anomaly detection, and cros
 
 - [Irys Stateful Swarms #59](https://github.com/dl1683/irys-stateful-swarms/pull/59): improved deterministic numerical verification and built a financial document verification workbench with evidence traceability and regression tests.
 - [Anomalib #3909](https://github.com/open-edge-platform/anomalib/pull/3909): proposed a modular, framework-independent visualization architecture through an RFC and architecture decision records.
-- [AchieveX #1](https://github.com/SahinS14/achieveX-SILICON-ACHIEVERS-CLUB/pull/1): fixed test fixture and normalization issues in the test suite.
 
 ---
 
