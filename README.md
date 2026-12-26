@@ -84,7 +84,7 @@ My research interests include **multimodal learning, anomaly detection, and cros
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/x2ankit">
-        <img src="https://github-stats-extended.vercel.app/api?username=x2ankit&amp;show_icons=true&amp;include_all_commits=true&amp;hide=stars&amp;bg_color=135,0D1117,172033,1B1833&amp;title_color=60A5FA&amp;text_color=C9D1D9&amp;icon_color=34D399&amp;border_color=30363D&amp;hide_border=true" width="100%" alt="GitHub statistics: commits, stars, issues and pull requests"/>
+        <img src="https://github-stats-extended.vercel.app/api?username=x2ankit&amp;custom_title=GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;hide=stars&amp;bg_color=135,0D1117,172033,1B1833&amp;title_color=60A5FA&amp;text_color=C9D1D9&amp;icon_color=34D399&amp;border_color=30363D&amp;hide_border=true" width="100%" alt="GitHub statistics: commits, stars, issues and pull requests"/>
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
