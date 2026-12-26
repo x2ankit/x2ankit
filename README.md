@@ -25,18 +25,26 @@
 
 ---
 
-# AI Engineer building agentic systems for real-world problems.
+I work across **AI engineering, applied AI research, and open source**. I build agentic systems, MCP integrations, Python backends, and evaluation pipelines, focusing on reliable tool use, multi-agent workflows, retrieval, and deterministic validation.
 
-I work in AI engineering—building reliable agent workflows, Python backends, and open source software. I care about solving real operational problems with measurable evaluation and deterministic guardrails, not tutorial-style demos.
+My research interests include **multimodal learning, anomaly detection, and cross-sensor domain shift**. I also contribute to open source by improving existing systems, proposing architecture changes, and building and testing practical features.
 
 ---
 
 ## Work
 
+### Projects
+
 - [Remediate](https://github.com/x2ankit/remediate): policy-bounded LLM agent for failed payments, tested on synthetic events.
 - [eDRis](https://github.com/x2ankit/edris): diabetic retinopathy screening prototype using MATLAB and ResNet-50.
 - [Cypher](https://github.com/x2ankit/cypher): integrity checks for computer vision datasets, models and inference records.
 - [Aeroguard](https://github.com/x2ankit/aeroguard): unsupervised anomaly analysis of NASA flight telemetry.
+
+### Open Source Contributions
+
+- [Irys Stateful Swarms #59](https://github.com/dl1683/irys-stateful-swarms/pull/59): improved deterministic numerical verification and built a financial document verification workbench with evidence traceability and regression tests.
+- [Anomalib #3909](https://github.com/open-edge-platform/anomalib/pull/3909): proposed a modular, framework-independent visualization architecture through an RFC and architecture decision records.
+- [AchieveX #1](https://github.com/SahinS14/achieveX-SILICON-ACHIEVERS-CLUB/pull/1): fixed test fixture and normalization issues in the test suite.
 
 ---
 
