@@ -6,7 +6,6 @@
   <img src="https://raw.githubusercontent.com/x2ankit/x2ankit/main/assets/quote-text-only.svg" alt="Intelligence becomes useful when it can act, adapt, and be measured."/>
 </p>
 
-
 <p>
   <a href="https://linkedin.com/in/ankit-tripathy">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -26,15 +25,13 @@
 
 ---
 
-I build AI systems and push them beyond the happy path to understand how they behave under real conditions.
+# AI Engineer building agentic systems for real-world problems.
 
-My focus is on **agentic AI, MCP servers, tool calling, multi-agent orchestration, LLM workflows, RAG, evaluation and inference engineering**. I’m interested in the engineering behind reliable AI systems: how models use tools, how agents coordinate, and what happens when components fail.
-
-I learn by building, experimenting, reading source code and contributing to open source. I’m especially interested in understanding how real systems are designed, tested and improved.
+I work in AI engineering—building reliable agent workflows, Python backends, and open source software. I care about solving real operational problems with measurable evaluation and deterministic guardrails, not tutorial-style demos.
 
 ---
 
-## Projects
+## Work
 
 - [Remediate](https://github.com/x2ankit/remediate): policy-bounded LLM agent for failed payments, tested on synthetic events.
 - [eDRis](https://github.com/x2ankit/edris): diabetic retinopathy screening prototype using MATLAB and ResNet-50.
@@ -88,8 +85,6 @@ I’m interested in open source as a way to learn from real codebases, collabora
 
 ---
 
----
-
 ## GitHub Activity
 
 <div align="center">
@@ -106,7 +101,6 @@ I’m interested in open source as a way to learn from real codebases, collabora
     </td>
   </tr>
 </table>
-
 
 ## Contribution Graph
 
