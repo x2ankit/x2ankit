@@ -26,10 +26,10 @@
 ---
 
 <p>
-  <img align="left" width="88" src="https://raw.githubusercontent.com/x2ankit/x2ankit/main/assets/dropcap-f.svg" alt="F"/>
-  or me, AI engineering means building systems that can act reliably and be evaluated clearly. I work across agent workflows, multi agent orchestration, MCP servers and tool integrations, retrieval systems, and Python backends, with a focus on evaluation, observability, and dependable execution. Alongside engineering, I explore applied AI research in multimodal learning, anomaly detection, and cross sensor domain shift, and contribute to open source.
+  I build agentic AI systems and production RAG pipelines, combining multi agent orchestration, MCP servers, tool calling, retrieval, and evaluation for reliable real world workflows. In open source, I work on upstream improvements, technical proposals, regression tests, and engineering problems that make AI tools more dependable. My applied AI research focuses on turning technical questions into reproducible experiments, comparing methods against meaningful baselines, and understanding where intelligent systems succeed or fail.
 </p>
-<br clear="left"/>
+
+<br/>
 
 ---
 
