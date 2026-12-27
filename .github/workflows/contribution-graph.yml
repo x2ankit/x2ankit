@@ -11,9 +11,10 @@ on:
 permissions:
   contents: write
 
-# Prevent concurrent runs from racing while updating the generated asset.
+# Serialize graph updates and preserve the newly generated SVG if main advances
+# while this job is preparing its commit.
 concurrency:
-  group: contribution-graph-${{ github.ref }}
+  group: contribution-graph-main
   cancel-in-progress: false
 
 jobs:
@@ -37,8 +38,12 @@ jobs:
           git add assets/contribution-graph.svg
           if git diff --cached --quiet; then
             echo "Contribution graph is already up to date."
-          else
-            git commit -m "chore: update contribution graph"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            exit 0
           fi
+
+          git commit -m "chore: update contribution graph"
+
+          # Another workflow or manual push may update main during generation.
+          # Prefer this run's freshly generated SVG when replaying its commit.
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main
