@@ -25,9 +25,11 @@
 
 ---
 
-I work across **AI engineering, applied AI research, and open source**. I build agentic systems, MCP integrations, Python backends, and evaluation pipelines, focusing on reliable tool use, multi-agent workflows, retrieval, and deterministic validation.
-
-My research interests include **multimodal learning, anomaly detection, and cross-sensor domain shift**. I also contribute to open source by improving existing systems, proposing architecture changes, and building and testing practical features.
+<p>
+  <img align="left" width="88" src="https://raw.githubusercontent.com/x2ankit/x2ankit/main/assets/dropcap-f.svg" alt="F"/>
+  or me, AI engineering means building systems that can act reliably and be evaluated clearly. I work across agent workflows, multi agent orchestration, MCP servers and tool integrations, retrieval systems, and Python backends, with a focus on evaluation, observability, and dependable execution. Alongside engineering, I explore applied AI research in multimodal learning, anomaly detection, and cross sensor domain shift, and contribute to open source.
+</p>
+<br clear="left"/>
 
 ---
 
