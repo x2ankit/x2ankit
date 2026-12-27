@@ -65,6 +65,7 @@
   </tr>
   <tr>
     <td align="center"><a href="https://docs.pydantic.dev/"><img src="https://cdn.simpleicons.org/pydantic/E92063" height="34" alt="Pydantic"/></a><br/>Pydantic</td>
+    <td align="center"><a href="https://www.sqlalchemy.org/"><img src="https://cdn.simpleicons.org/sqlalchemy/D71F00" height="34" alt="SQLAlchemy"/></a><br/>SQLAlchemy</td>
     <td align="center"><a href="https://qdrant.tech/"><img src="https://cdn.simpleicons.org/qdrant/DC244C" height="34" alt="Qdrant"/></a><br/>Qdrant</td>
     <td align="center"><a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="34" alt="PostgreSQL"/></a><br/>PostgreSQL</td>
     <td align="center"><a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="34" alt="MySQL"/></a><br/>MySQL</td>
