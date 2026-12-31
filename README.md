@@ -4,6 +4,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1200&color=E6EDF3&center=true&vCenter=true&width=420&lines=Hi%2C+I'm+Ankit" alt="Hi, I'm Ankit"/>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/x2ankit/x2ankit/main/assets/quote-text-only.svg" alt="Intelligence becomes useful when it can act, adapt, and be measured."/>
+</p>
+
 <p>
   <a href="https://linkedin.com/in/ankit-tripathy">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
