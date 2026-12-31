@@ -1,9 +1,7 @@
 <div align="center">
 
-# Ankit Arayan Tripathy
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/x2ankit/x2ankit/main/assets/quote-text-only.svg" alt="Intelligence becomes useful when it can act, adapt, and be measured."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1200&color=E6EDF3&center=true&vCenter=true&width=420&lines=Hi%2C+I'm+Ankit" alt="Hi, I'm Ankit"/>
 </p>
 
 <p>
@@ -26,26 +24,8 @@
 ---
 
 <p>
-  I build agentic AI systems and production RAG pipelines, combining multi agent orchestration, MCP servers, tool calling, retrieval, and evaluation for reliable real world workflows. In open source, I work on upstream improvements, technical proposals, regression tests, and engineering problems that make AI tools more dependable. My applied AI research focuses on turning technical questions into reproducible experiments, comparing methods against meaningful baselines, and understanding where intelligent systems succeed or fail.
+  I'm an AI Engineer working across agentic systems, MCP, production-grade RAG and LLM-powered applications. My work centres on understanding how intelligent systems are designed and operate, from agent architectures, orchestration and tool use to retrieval, context management and evaluation. I spend time navigating complex codebases, tracing execution paths and understanding the architectural decisions that connect individual components into dependable systems. I also work on applied AI research, with an emphasis on reproducible experiments and evaluating how these systems behave in practice.
 </p>
-
-<br/>
-
----
-
-## Work
-
-### Projects
-
-- [Remediate](https://github.com/x2ankit/remediate): policy-bounded LLM agent for failed payments, tested on synthetic events.
-- [eDRis](https://github.com/x2ankit/edris): diabetic retinopathy screening prototype using MATLAB and ResNet-50.
-- [Cypher](https://github.com/x2ankit/cypher): integrity checks for computer vision datasets, models and inference records.
-- [Aeroguard](https://github.com/x2ankit/aeroguard): unsupervised anomaly analysis of NASA flight telemetry.
-
-### Open Source Contributions
-
-- [Irys Stateful Swarms #59](https://github.com/dl1683/irys-stateful-swarms/pull/59): improved deterministic numerical verification and built a financial document verification workbench with evidence traceability and regression tests.
-- [Anomalib #3909](https://github.com/open-edge-platform/anomalib/pull/3909): proposed a modular, framework-independent visualization architecture through an RFC and architecture decision records.
 
 ---
 
@@ -62,6 +42,7 @@
     <td align="center"><a href="https://www.langchain.com/langgraph"><img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="34" alt="LangGraph"/></a><br/>LangGraph</td>
     <td align="center"><a href="https://qdrant.tech/rag/"><strong>RAG</strong></a></td>
     <td align="center"><a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" height="34" alt="FastAPI"/></a><br/>FastAPI</td>
+    <td align="center"><a href="https://modelcontextprotocol.io/"><strong>MCP</strong></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://docs.pydantic.dev/"><img src="https://cdn.simpleicons.org/pydantic/E92063" height="34" alt="Pydantic"/></a><br/>Pydantic</td>
